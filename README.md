@@ -1,4 +1,4 @@
-# Paid TP (Fabric 26.3, server-side)
+# Paid TP (Fabric 26.4.1, server-side)
 
 ## Build (needs JDK 25)
     ./gradlew build          (Windows: gradlew.bat build)
